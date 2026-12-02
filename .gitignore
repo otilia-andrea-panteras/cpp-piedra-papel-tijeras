@@ -1,0 +1,7 @@
+# Ejecutable compilado
+juego
+
+# Archivos intermedios de compilación
+*.o
+*.out
+*.exe   
